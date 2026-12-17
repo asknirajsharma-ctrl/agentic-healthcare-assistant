@@ -1,0 +1,4 @@
+healthcare.db
+__pycache__/
+.env
+.ipynb_checkpoints/
